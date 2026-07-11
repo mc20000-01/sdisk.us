@@ -1,0 +1,16 @@
+## about
+
+This site is generated from plain text files written in a BBCode/Markdown hybrid, parsed entirely client-side — no build step, no framework, just static files GitHub Pages can serve as-is.
+
+[spoiler=why not just use markdown]
+Because BBCode still wins for a few things markdown never bothered with — [u]underline[/u], [color=#f0a840]inline color[/color], [size=22]size[/size], and spoiler tags. Mixing both means you're never stuck.
+[/spoiler]
+
+**stack**
+
+```text
+static html/css/js
+BBMD parser (assets/engine.js)
+pages/*.bbmd content
+GitHub Pages hosting
+```

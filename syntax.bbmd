@@ -1,0 +1,68 @@
+# syntax.help
+
+Use markdown, BBCode, or mix both on the same page. Whatever's easiest for that line.
+
+## headings
+
+```text
+# h1        [h1]h1[/h1]
+## h2       [h2]h2[/h2]
+```
+
+## text
+
+**bold** or [b]bold[/b] · *italic* or [i]italic[/i] · [u]underline[/u] · ~~strike~~ or [s]strike[/s] · `inline code`
+
+[color=#8ee6a0]colored text[/color] via `[color=#8ee6a0]...[/color]`, and [size=20]bigger text[/size] via `[size=20]...[/size]`.
+
+## lists
+
+```text
+- unordered      [list]
+- item           [*]item
+                 [/list]
+
+1. ordered       [list=1]
+2. item          [*]item
+                 [/list]
+```
+
+## quotes
+
+```text
+> markdown quote
+
+[quote=name]
+bbcode quote, optionally attributed
+[/quote]
+```
+
+## links & images
+
+```text
+[text](url)              markdown link
+[url=link]text[/url]     bbcode link
+![alt](src)               markdown image
+[img]src[/img]             bbcode image
+[youtube]VIDEO_ID[/youtube]
+```
+
+## code
+
+Inline: `` `like this` ``. Blocks: triple backticks with an optional language, or `[code]...[/code]`.
+
+## misc
+
+```text
+---              horizontal rule
+[hr]
+
+[center]...[/center]      centered block
+[right]...[/right]        right-aligned block
+
+[spoiler=label]
+hidden content
+[/spoiler]
+```
+
+That's the whole language. New pages just need a `.bbmd` file in `pages/` and an entry in `pages.json`.

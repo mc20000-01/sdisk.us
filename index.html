@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sdisk.us</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="crt-line"></div>
+
+<header class="termbar">
+  <div class="termbar-left">
+    <span class="prompt"><span class="user">sandisk</span><span class="at">@</span><span class="host">sdisk.us</span></span><span class="colon">:~$</span>
+    <span id="termbar-path">/</span><span class="cursor">▌</span>
+  </div>
+  <div class="termbar-right" id="clock">00:00:00</div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="pages">
+    <div class="sidebar-head"># ls -la ./pages</div>
+    <div class="listing-head">total <span id="page-count">0</span></div>
+    <ul id="nav-list"></ul>
+  </nav>
+
+  <main class="content" id="content">
+    <div class="loading">loading…</div>
+  </main>
+</div>
+
+<footer class="statusline">
+  <span id="status-slug">~</span>
+  <span class="statusline-sep">·</span>
+  <span>rendered by bbmd.js</span>
+  <span class="statusline-sep">·</span>
+  <span id="status-uptime">uptime 0s</span>
+</footer>
+
+<script src="assets/engine.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

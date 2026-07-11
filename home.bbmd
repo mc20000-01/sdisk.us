@@ -1,0 +1,22 @@
+# sdisk.us
+
+Welcome. This is [b]sandisk's[/b] corner of the internet — homelab experiments, tools, and whatever else survives long enough to get written up.
+
+[quote=root@node1]
+uptime is a lie, but the coffee is real.
+[/quote]
+
+## currently running
+
+- multi-node Arch Linux cluster
+- Cloudflare Tunnel + Tailscale mesh
+- a growing pile of side projects
+
+## recent
+
+1. [about](#about) — who's behind this
+2. [syntax.help](#syntax) — how pages on this site are written
+
+---
+
+Edit `pages/home.bbmd` to change this page. Add new pages by dropping a `.bbmd` file in `pages/` and listing it in `pages.json`.
